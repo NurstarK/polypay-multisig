@@ -1,0 +1,13 @@
+{
+  "name": "polypay-multisig-skill",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Bundled scripts for the polypay-multisig skill: bootstrap, transfer, status",
+  "dependencies": {
+    "@aztec/bb.js": "0.84.0",
+    "@noir-lang/noir_js": "1.0.0-beta.6",
+    "circomlibjs": "^0.1.7",
+    "viem": "^2.31.1"
+  }
+}
